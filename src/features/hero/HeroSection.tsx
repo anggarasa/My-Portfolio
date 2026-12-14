@@ -18,11 +18,11 @@ export function HeroSection() {
         <div className="border-b-2 border-[#0A0A0A] pb-6 mb-8 flex flex-col md:flex-row md:items-end md:justify-between gap-4 gsap-hero-title">
           <div>
             <div className="flex items-center space-x-2 mb-2">
-              <span className="bg-[#EF4444] text-[#FAFAFA] text-[10px] font-bold uppercase tracking-[0.15em] px-2 py-0.5 font-mono">
-                AUTO DEPLOY AKTIF
+              <span className="rounded-full border border-[#166534] bg-[#DCFCE7] text-[#166534] text-[10px] font-bold uppercase tracking-[0.15em] px-3 py-1 font-mono">
+                UJI AUTO DEPLOY #2
               </span>
               <span className="text-xs font-bold uppercase tracking-[0.12em] text-[#525252] font-body">
-                REKAYASA SISTEM WEB & MOBILE // SUBANG, ID
+                VERSI TERBARU // WEB & MOBILE // SUBANG, ID
               </span>
             </div>
             <h1 className="font-display text-4xl sm:text-6xl md:text-7xl lg:text-8xl tracking-tight text-[#0A0A0A] leading-none uppercase">
