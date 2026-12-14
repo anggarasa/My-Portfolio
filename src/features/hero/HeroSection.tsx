@@ -19,7 +19,7 @@ export function HeroSection() {
           <div>
             <div className="flex items-center space-x-2 mb-2">
               <span className="bg-[#EF4444] text-[#FAFAFA] text-[10px] font-bold uppercase tracking-[0.15em] px-2 py-0.5 font-mono">
-                COVER STORY
+                AUTO DEPLOY AKTIF
               </span>
               <span className="text-xs font-bold uppercase tracking-[0.12em] text-[#525252] font-body">
                 REKAYASA SISTEM WEB & MOBILE // SUBANG, ID
